@@ -21,18 +21,197 @@
 
 
 /* ===== BASE ===== */
+/* On fait le reset pour enlever les marges par défaut du navigateur */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* On fait border-box pour que padding et bordure ne changent pas la largeur */
+}
 
 
 /* ===== EN-TÊTE ET MENU ===== */
 
+/* On fait .entete en flex pour aligner logo titre et menu sure une ligne */
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* On écarte les éléments aux extrémités */
+  gap: 20px;
+  padding: 10px 40px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
 
+/* On fait .logo img en block pour supprimer l'espace sous l'image */
+.logo img {
+  display: block;
+
+}
+
+/* On fait .menu en flex pour mettre les liens à l'horizontale*/
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+/* On fait .menu a pour enlever le soulignement et choisir la couleur */
+.menu a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+
+/* On fait la page active en vert, sans trait dessous */
+.menu a[aria-current="page"] {
+  border-bottom: none;
+  color: #0a4b0c;
+}
+
+/* On fait main avec un espace intérieur sur les côtés */
+main {
+  padding: 20px 40px;
+}
+
+/* On fait l'image principale pleine larger avec coins arrondis */
+#image_principale {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;  /* On recadre l'image sansla déformer */
+  border-radius: 8px;
+}
 /* ===== CONTENU ===== */
 
+/* On fait .Acueil en relative pour poser le texte par-dessus de l'image */
+.Accueil {
+  position: relative;
+  font-family:"Boldonse",Arial,sans-serif;
+}
+
+/* On fait un voile blanc dégardé sur l'image fort à gauche transparent à droite */
+.Accueil::after {
+  content: "";
+  position: absolute;
+  inset: 0;  /* On couvre toute l'image */
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.85)0%, rgba(255, 255, 255, 0.6)40%, rgba(255, 255, 255, 0)75%);
+  border-radius: 8px;
+}
+
+/* On fait .Accueil-text en absolute pour le centrer verticalement sur l'image */
+.Accueil-text {
+  position: absolute;
+  z-index: 1;  /* On met le texte au-dessus du voile */
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  max-width: 45%;
+}
+
+/* On fait le titre h1 grand et vert foncé */
+.Accueil-text h1 {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom : 10px;
+  color: #072f08;
+}
+
+/* On fait le sous-titre h2 plus petit */
+.Accueil-text h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* On fait le paragraphe de présentation */
+.Accueil-text p {
+  margin-bottom: 20px;
+}
+
+/* ==== BOUTONS ==== */
+/* On fait .btn pour la forme commune des deux boutons*/
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+/* On fait .btn-vert pour le bouton Cartographie */
+.btn-vert {
+  background: #2e4a2a;
+}
+
+/* On fait .btn-brun pour le bouton Recommandation */
+.btn-brun {
+  background: #8a4b32;
+}
+
+/* ====SECTION BAS (vidéo+cartes)==== */
+
+/* On fait la colonne des piliers plus large que la vidéo */
+.piliers {
+  flex: 1.6 1 0;
+  min-width: 0;
+}
+
+/* On centre le titre des piliers */
+.piliers h2 {
+  text-align: center;
+}
+
+/* On fait .cartes en flex pour aligner les 3 cartes sur une ligne */
+.cartes {
+  display: flex;
+  gap: 20px;
+}
+
+/* On fait .carte pour que chaque image garde sa proportion dans sa colonne */
+.carte {
+  flex: 1 1 0;
+  min-width: 0px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* On fait .bas en flex pour mettre la vidéo  à gauche et les cartes à droite */
+.bas {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+/* On fait les titres h2 de la section du bas */
+.bas h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* On fait la colonne vidéo plus étroite */
+.video {
+  flex: 1 1 0;
+  min-width: 0;
+  height: auto;
+}
+
+/* On fait la vidéo à 100% de vsa colonne */
+.video video {
+  width: 100%;
+  border-radius: 8px;
+}
+ 
 
 /* ===== FORMULAIRES ===== */
 
 
 /* ===== PIED DE PAGE ===== */
+
 
 
 /* ===== RESPONSIVE ===== */

@@ -6,14 +6,19 @@
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.jpeg" alt="" width="70" height="70">
+    </a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -26,18 +31,46 @@
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
-
+    <section class="Accueil">
+    <img id="image_principale" src="images/drone.webp" alt="drone">
+    <div class="Accueil-text">
+    <h1>CartoDrone:</h1>
+    <h2>Cartographie de précision & <br>Analyse des sols par drone</h2>
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
       (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+    <p>Plateforme interactive et pédagogique d’agronomie de précision,<br>
+       de cartographie et d’aide à la décision pour les agriculteurs.</p>
+       <a href="pages/cartographie.html" class="btn btn-vert">Explorer la Cartographie</a>
+       <a href="pages/recommandation.html" class="btn btn-brun">Outil de Recommandation</a>
+    </div>
+    </section>
+    <section class="bas">
+      <div class="video">
+        <h2>Capsule vidéo & Travaux pratiques</h2>
+        <video src="videos/" controls></video>
+
+      </div>
+
+    
+     <div class="piliers">
+      <h2>Nos 3 Piliers Méthodologiques</h2>
+      <div class="cartes">
+        <img class="carte" src="images/cartographie.webp" alt="Cartographie par drone">
+        <img class="carte" src="images/F.pedologique.webp" alt="Fosse pédologique">
+        <img class="carte" src="images/analyse.webp" alt="Analyses du sol">
+      </div>
+     </div>
+    </section>
+
+    
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br> Prénom: Sidi Mohamed Camara<br> Nom: Massa</p>
   </footer>
 </body>
 </html>
