@@ -15,7 +15,7 @@
 <body>
   <header class="entete">
     <a class="logo" href="index.html">
-      <img src="images/logo.jpeg" alt="" width="70" height="70">
+      <img src="images/logo.jpeg" alt="logo" width="70" height="70">
     </a>
     <nav aria-label="Menu principal">
       <ul class="menu">
@@ -44,14 +44,16 @@
     -->
     <p>Plateforme interactive et pédagogique d’agronomie de précision,<br>
        de cartographie et d’aide à la décision pour les agriculteurs.</p>
-       <a href="pages/cartographie.html" class="btn btn-vert">Explorer la Cartographie</a>
-       <a href="pages/recommandation.html" class="btn btn-brun">Outil de Recommandation</a>
+       <a class="btn btn-vert" href="pages/cartographie.html">Explorer la Cartographie</a>
+       <a class="btn btn-brun" href="pages/recommandation.html">Outil de Recommandation</a>
     </div>
     </section>
     <section class="bas">
       <div class="video">
         <h2>Capsule vidéo & Travaux pratiques</h2>
-        <video src="videos/" controls></video>
+        <video preload="none" poster="images/Fosse P.jpeg" width="460" height="320" controls>
+          <source src="videos/Capsule Vidéo-leger.mp4" type="video/mp4">
+        </video>
 
       </div>
 

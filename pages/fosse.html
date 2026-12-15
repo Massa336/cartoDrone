@@ -10,23 +10,43 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="../images/logo.jpeg" alt="logo" width="70" height="70">
+      <span class="badge-titre">La fosse pédologique</span>
+    </a>
     <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+      <ul class="menu">
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
+        <li><a href="../pages/cartographie.html">Cartographie</a></li>
+        <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        <li><a href="../pages/a-propos.html">À propos</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <h1>La fosse pédologique</h1>
+
+    <section class="fiche-pedo">
+      <div class="fiche-texte">
+      <span class="badge">Pédologie de Terrain</span>
+      <h3>Ouverture et lecture d'une fosse pédologique</h3>
+      <p>Une fosse pédologique (généralement de 1m à 1,5m de profondeur) permet d'observer l'organisation verticale du sol en couches successives appelées horizons, orientée face au soleil pour une lecture fidèle des couleurs (Code Munsell).<br>
+         Évaluation de la texture : Proportions d'argile, de limon et de sable (test tactile au terrain).<br>
+         Structure et porosité : Observation des agrégats (grumeleuse, polyédrique, massive) conditionnant la circulation de l'air et de l'eau.<br>
+         Profondeur d'enracinement : Identification d'éventuels obstacles (croûte calcaire, semelle de labour).</p>
+
+      </div>
+      <div class="fiche-images">
+        <img src="../images/Fosse pedologique.jpeg" alt="Fosse pédologique">
+        <img src="../images/Fosse P.jpeg" alt="Fosse.p">
+
+      </div>
+    </section>
 
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
@@ -37,7 +57,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br> Prénom: Sidi Mohamed Camara<br> Nom: Massa</p>
   </footer>
 </body>
 </html>
