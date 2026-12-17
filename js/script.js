@@ -18,13 +18,22 @@
 // les constantes analyseSol et besoinsCultures y sont donc utilisables.
 // =========================================================
 
-// ===== MENU =====
+// ===== MENU MOBILE =====
+const btnMenu = document.getElementById("btn-menu");
+const menuNav = document.querySelector(".entete nav");
 
+if(btnMenu && menuNav) {
+    btnMenu.addEventListener("click", () => {
+        const ouvert = menuNav.classList.toggle("ouvert");
+        btnMenu.setAttribute("aria-expanded", ouvert);
+    })
+}
 
-// ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+
+// ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 
 // Liste des cultures //
@@ -63,5 +72,28 @@ if(conteneurBoutons) {
     bouton.addEventListener("click", () => afficherProfil(culture, bouton));
     conteneurBoutons.appendChild(bouton);
 })
+}
+
+// =====ANALYSES DU SOL===== //
+// liste des paramètres //
+const analyses = [
+    {paramètre: "ph(eau)", valeur:"6.25",  interpretation: "Neutre/Optimal"},
+    {paramètre: "Azote total(N)", valeur:"1.4 g/kg",  interpretation: "Moyen"},
+    {paramètre: "Matière organique", valeur:"21.1 g/kg",  interpretation: "Moyen(~2.1%)"},
+    {paramètre: "Phosphore(P₂O₅)", valeur:"0.02 g/kg",  interpretation: "Déficitaire"},
+    {paramètre: "Potassium(K₂O)", valeur:"0.0665 g/kg",  interpretation: "Faible"},
+]
+
+const corpsTableau = document.getElementById("an-corps")
+
+//Remplit le tableau seulement si on est sur la page analyses //
+if(corpsTableau) {
+    analyses.forEach(ligne => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td>${ligne.paramètre}</td> <td>${ligne.valeur}</td> <td><span class="an-etat an-${ligne.niveau}">${ligne.interpretation}</span></td>`;
+
+        corpsTableau.appendChild(tr);
+    });
+    
 }
 

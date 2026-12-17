@@ -10,23 +10,69 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+ <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="../images/logo.jpeg" alt="logo" width="70" height="70">
+      <span class="badge-titre">Aide à la Décision Agronomique</span>
+    </a>
     <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+      <ul class="menu">
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
+        <li><a href="../pages/cartographie.html">Cartographie</a></li>
+        <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        <li><a href="../pages/a-propos.html">À propos</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Analyses du sol</h1>
+    <h1 class="titre">Analyses du sol</h1>
+
+    <section class="an-section">
+
+      <div class="an-texte">
+      <span class="an-badge">Agronomie & fertilisation</span>
+      <h2>Analyses physico-chimiques des échantillon</h2>
+      <p>Des échantillons composites sont prélevés dans chaque horizon<br> majeur puis analysés au laboratoire afin de quantifier les réserves<br> nutritives disponibles pour les plantes.<br>
+
+        pH du sol (eau / KCl) : Détermine la disponibilité des éléments nutritifs et l'activité biologique (optimum général entre 6,2 et 7,2).<br>
+        Carbone Organique (C) & Matière Organique : Indicateur clé de la fertilité physique, biologique et de la rétention en eau.<br>
+        Macro-éléments (N, P, K) : Azote (croissance végétative), Phosphore (enracinement et floraison), Potassium (régulation hydrique et qualité des fruits).</p>
+      
+        <ul class="an-liste">
+          <li>
+            <strong>pH du sol (eau / KCl) :</strong>
+            Détermine la disponibilité des éléments nutritifs et l'activité
+            biologique (optimum général entre 6,2 et 7,2)
+          </li>
+          <li>
+            <strong>Carbone organique (C) & matière organique :</strong>
+            Indicateur clé de la fertilité physique, biologique et de la
+            rétention en eau.
+          </li>
+          <li>
+            <strong>Macro-éléments (N, P, K) :</strong>
+            Azote (croissance végétative), Phosphore (enracinement et floraison),
+            Potassium (régulation hydrique et qualité des fruits).
+          </li>
+        </ul>
+      </div>
+      <div class="an-synthese">
+        <h3>Synthèse des paramètres analysés sur la parcelle</h3>
+        <table class="an-table">
+          <thead>
+            <tr>
+              <th>Paramètre</th>
+              <th>Valeur mesurée</th>
+              <th>Interpretation</th>
+            </tr>
+          </thead>
+          <tbody id="an-corps"></tbody>
+        </table>
+      </div>
 
     <!-- TODO :
       Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
