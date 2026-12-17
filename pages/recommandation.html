@@ -6,30 +6,75 @@
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
   <title>Recommandation — CartoDrone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="../images/logo.jpeg" alt="logo" width="70" height="70">
+      <span class="badge-titre">Aide à la Décision Agronomique</span>
+    </a>
     <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+      <ul class="menu">
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
+        <li><a href="../pages/cartographie.html">Cartographie</a></li>
+        <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        <li><a href="../pages/a-propos.html">À propos</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Outil de recommandation de cultures</h1>
+    <h1 class="titre">Outil de recommandation de cultures</h1>
+      <div class="contenaire-cartes">
+        <div class="titre-carte">
+          <h2>État actuel du sol analysé</h2>
+          <p>Données issues de l'horizon cultural (0-35 cm) de notre parcelle d'étude :</p>
 
-    <!-- TODO :
+          <div class="grille-cartes">
+          <div class="petite-carte">
+            <span class="carte-label">Azote (N)</span>
+            <span class="carte-value">1.4 g/kg</span>
+          </div>
+          <div class="petite-carte">
+            <span class="carte-label">Phosphore (P₂O₅)</span>
+            <span class="carte-value">0.02 g/kg</span>
+          </div>
+          <div class="petite-carte">
+            <span class="carte-label">Potassium (K₂O)</span>
+            <span class="carte-value">0.0665g/kg</span>
+          </div>
+          <div class="petite-carte">
+            <span class="carte-label">Matière organique</span>
+            <span class="carte-value">21.1 g/kg</span>
+          </div>
+          <div class="petite-carte">
+            <span class="carte-label">pH du sol (Horizon A)</span>
+            <span class="carte-value">6.25</span>
+          </div>
+          </div>
+
+        </div>
+      </div>
+
+
+    <div id="zone-image">
+    <p id="message">Choisis une culture pour voir son profil.</p>
+    <img id="image-profil" alt="" hidden>
+    </div>
+    <div id="boutons"></div>
+
+
+    <!-- TODO
+      :
       L'utilisateur choisit une culture. La page lui indique :
       - si la culture peut réussir ou non dans les conditions actuelles du sol ;
       - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
@@ -38,8 +83,9 @@
     -->
   </main>
 
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br> Prénom: Sidi Mohamed Camara<br> Nom: Massa</p>
   </footer>
 </body>
 </html>

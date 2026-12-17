@@ -53,6 +53,9 @@
   display: flex;
   gap: 20px;
   list-style: none;
+  font-family: 'Poppins', sans-serif;
+  font-style: 800;
+  font-style: italic;
 }
 
 /* On fait .menu a pour enlever le soulignement et choisir la couleur */
@@ -60,6 +63,7 @@
   text-decoration: none;
   color: #222;
   font-size: 14px;
+  font-family: "Semi bold italic",Arial,sans-serif;
 }
 
 
@@ -67,6 +71,11 @@
 .menu a[aria-current="page"] {
   border-bottom: none;
   color: #0a4b0c;
+}
+.menu a:hover {
+  background-color: #2e4a2a;
+  color: white;
+  border-radius: 20px;
 }
 
 /* On fait main avec un espace intérieur sur les côtés */
@@ -244,27 +253,110 @@ main {
 .badge-titre {
   display: inline-block;
   padding: 4px 12px;
-  background-color: #a9dc9e;
+  background-color: rgba(169, 220, 158, 0.6);
   border-radius: 20px;
   font-size: 14px;
   font-weight: bold;
   margin-bottom: 10px;
   color: black;
 }
+.titre {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #072f08;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom:10px ;
+  color: white;
+}
 h3 {
   color: #0c660f;
 }
+ 
+/* ===== FORMULAIRES ===== */
+#boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+#message {
+  display: inline-block;
+  padding: 10px 14px;
+  background-color: #072f08;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+
+.btn-culture {
+  padding: 10px 18px;
+  border: 2px solid #1f3d2b;
+  border-radius: 20px;
+  background: rgba(169, 220, 158, 0.6);
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-culture.actif {
+  background: #1f3d2b;
+  color:black;
+}
+#zone-image {
+  margin-top: 15px;
+}
+#zone-image img {
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.contenaire-cartes{
+  max-width: 1000px;
+}
+
+.titre-carte{
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.grille-cartes{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.petite-carte{
+  background: #f5f7f2;
+  padding: 12px 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+.carte-label{
+  display: block;
+  font-size: 14px;
+  color: #8b5a3c;
+}
+.carte-value{
+  display: block;
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f3d2b;
+}
+
+/* ===== PIED DE PAGE ===== */
+
 footer {
   text-align: center;
   color: #0c660f;
 }
- 
-
-/* ===== FORMULAIRES ===== */
-
-
-/* ===== PIED DE PAGE ===== */
-
-
 
 /* ===== RESPONSIVE ===== */
